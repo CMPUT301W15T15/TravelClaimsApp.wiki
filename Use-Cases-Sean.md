@@ -1,4 +1,4 @@
-Name | add claim | 
+### Name  add claim | 
 ----|------|
 Actor | User
 Goal | add claim | 
