@@ -1,6 +1,7 @@
-dog | bird | 
+Name| add claim | 
 ----|------|
-foo | dod | 
-bar | bar  | 
-baz | baz  | 
-cat | cow |
+Actor | User
+Goal | add claim | 
+Trigger | User select add claim  | 
+precondition | Input information conrrectly  | 
+postcondition | display information into a ListView |
