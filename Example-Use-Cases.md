@@ -1,23 +1,26 @@
-**Sean:**
-UserAddExpense
-UserAddTag
-UserDeleteExpense
-UserDeleteClaim
-UserEditClaim
-UserEditExpense
-**Chris:**
-UserRemoveTag
-UserRenameTag
-UserFilterTag
-UserFlagExpense
-UserTakePhotoOfReceipt
-UserViewReciept
-UserDeletePhoto
-**Bo:**
-UserSubmitClaim
-UserApproverViewApprove comment
-userApproverView Claim
-userApproverView receipt 
+* **Sean:**
+* UserAddExpense
+* UserAddTag
+* UserDeleteExpense
+* UserDeleteClaim
+* UserEditClaim
+* UserEditExpense
+* **Chris:**
+* UserRemoveTag
+* UserRenameTag
+* UserFilterTag
+* UserFlagExpense
+* UserTakePhotoOfReceipt
+* UserViewReciept
+* UserDeletePhoto
+* **Bo:**
+* UserSubmitClaim
+* UserApproverViewApprove comment
+* userApproverViewClaim
+* userApproverViewReceipt 
+* userApproverCommentsClaim
+* userApproverReturnsClaim
+* userApprovesApprovesClaim
 
 ##### Use Case 1 Example
 |||
