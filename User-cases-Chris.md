@@ -43,7 +43,7 @@ Exception||
 |Name | userFilterTag|
 |Actor | User|
 Goal | To show the claims with a specific tag that user selected| 
-Trigger | User select filter and select a name of tag | 
+Trigger | User select one or more tags | 
 precondition | at lest one claim with tag on it  | 
 postcondition | display a listview for claims with that tag |
 1| Click filter button|
