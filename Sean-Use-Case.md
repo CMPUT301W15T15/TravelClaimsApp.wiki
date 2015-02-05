@@ -12,16 +12,17 @@ UserAddExpense
 |Actor | User|
 Goal | add a claim | 
 Trigger | User select add claim  | 
-Precondition | Input information conrrectly  | 
+Precondition | User has a claim they want to enter| 
 Postcondition | Claim is added to list and displayed|
-Basic Flow 1| Enter claim name, description, ....|
-2| Press return button or add expense button|
-3| System displays information or goes to add expense|
+Basic Flow 1| System displays add/edit claim view|
+2| User enters information|
+3|User chooses to leave edit/add claim view|
+4| System displays next view|
 Exception 1| Claim name already exists |
 1.1| Display message telling user claim name already exists|
 1.2| Give user option to change name or discard claim
-2|Empty name field |
-2.1 |System displays message telling user to enter name  
+3|Empty name field |
+3.1 |System displays message telling user to enter name  
 ##### Use Case 2: UserAddTag
 |||
 |----:|-----|
@@ -29,10 +30,12 @@ Exception 1| Claim name already exists |
 |Actor | User|
 Goal | Add a tag to a claim | 
 Trigger | User select add tag function| 
-Precondition | User wants to add a tag | 
+Precondition | User wants to add a tag| 
 Postcondition | Tag is added to claim|
-Basic Flow 1| Enter tag name or select from list of current tags|
-2| System displays tag with claim information|
+Basic Flow 1| System displays add tag view |
+2| User selects tag from list of current or enters new tag name|
+3| User selects add tag|
+3| System displays tag with claim information|
 Exception | |
 ##### Use Case 3: UserDeleteClaim
 |||
