@@ -6,6 +6,7 @@
 * UserTakePhotoOfReceipt
 * UserViewReciept
 * UserDeletePhoto
+
 ##### userRemoveTag
 |||
 |----:|-----|
@@ -59,7 +60,7 @@ Exception||
 2| There are no any tags added into the menu.
 2.1|Display a message that telling the user that there is no any tag.
 2.2|All claims don't have any tags but there are tags in the menu.
-2.3|Display the message that telling the user that there is tag on any claim.
+2.3|Display the message that telling the user that there is no tag on any claim.
 
 ##### userFlagExpense
 |||
@@ -76,7 +77,5 @@ Basic Flow|
 3| Click "flag" |
 4| System present the expense item has flaged |
 Exception||
-2| There are no any tags added into the menu.
-2.1|Display a message that telling the user that there is no any tag.
-2.2|All claims don't have any tags but there are tags in the menu.
-2.3|Display the message that telling the user that there is tag on any claim.
+3| This expense item has already been flaged.
+3.1|Display a message that telling the user this expense item has already flaged.
