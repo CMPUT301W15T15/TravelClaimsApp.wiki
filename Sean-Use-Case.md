@@ -11,7 +11,7 @@ UserAddExpense
 |Name | UserAddClaim|
 |Actor | User|
 Goal | add a claim | 
-Trigger | User select add claim  | 
+Trigger | User selects add claim| 
 Precondition | User has a claim they want to enter| 
 Postcondition | Claim is added to list and displayed|
 Basic Flow 1| System displays add/edit claim view|
@@ -23,7 +23,79 @@ Exception 1| Claim name already exists |
 1.2| Give user option to change name or discard claim
 3|Empty name field |
 3.1 |System displays message telling user to enter name  
-##### Use Case 2: UserAddTag
+##### Use Case 2: UserDeleteClaim
+|||
+|----:|-----|
+|Name | UserDeleteClaim|
+|Actor | User|
+Goal | Delete a claim from current claim list | 
+Trigger | User select delete claim| 
+Precondition | Claim exists| 
+Postcondition | Claim is deleted from list|
+Basic Flow 1| Claim is selected to be deleted by user|
+2| System displays new list after deletion|
+Exception 1||
+##### Use Case 3: UserEditClaim
+|||
+|----:|-----|
+|Name | UserEditClaim|
+|Actor | User|
+Goal | Edit a claim from current claim list | 
+Trigger | User selects edit claim| 
+Precondition | User knows what they want to change, and claim is editable| 
+Postcondition | User changes are made to the claim|
+Basic Flow 1| System displays edit/add claim view|
+2| User chooses to either make a change or not to make a change|
+3| User exits edit/add claim view|
+Exception 2| User changes name to be blank or duplicate of another claim|
+2.1|Systems undo's changes and prompts user to enter new claim name|
+2.2|User changes claim end-date to be before claim start date|
+2.3|System undo's changes and prompts user to enter new end-date or start date|
+##### Use Case 4: UserAddExpense
+|||
+|----:|-----|
+|Name | UserAddExpense|
+|Actor | User|
+Goal | Add a expense item to a claim | 
+Trigger | User selects add expense| 
+Precondition | User has a expense to add, claim exists and claim is in editable status| 
+Postcondition | Expense is added to claim|
+Basic Flow 1| System displays add/edit expense view|
+2| User enters expense information|
+3| User chooses to exit add/edit expense view|
+4| System displays updated expense list|
+Exception 2| Expense name already exists |
+2.1| System prompts user to change name|
+2.2| Expense name is left blank|
+2.3|System prompts user to input expense name|
+##### Use Case 5: UserDeleteExpense
+|||
+|----:|-----|
+|Name | UserDeleteExpense|
+|Actor | User|
+Goal | Delete a expense item from a claim | 
+Trigger | User selects delete expense| 
+Precondition | User has a expense to add, claim exists and claim is in editable status| 
+Postcondition | Expense is deleted from claim|
+Basic Flow 1| User selects the expense to be deleted|
+2| System deletes expense and displays new expense list|
+Exception | |
+##### Use Case 6: UserEditExpense
+|||
+|----:|-----|
+|Name | UserEditExpense|
+|Actor | User|
+Goal | Edit a expense from current claim | 
+Trigger | User selects edit expense| 
+Precondition | User knows what they want to change, and claim is editable| 
+Postcondition | User changes are made to the expense|
+Basic Flow 1| System displays edit/add expense view|
+2| User chooses to either make a change or not to make a change|
+3| User exits edit/add expense view|
+Exception 2| User changes name to be blank or duplicate of another expense|
+2.1|Systems undo's changes and prompts user to enter new claim name|
+ 
+##### Use Case 7: UserAddTag
 |||
 |----:|-----|
 |Name | UserAddTag|
@@ -35,33 +107,5 @@ Postcondition | Tag is added to claim|
 Basic Flow 1| System displays add tag view |
 2| User selects tag from list of current or enters new tag name|
 3| User selects add tag|
-4| System displays tag with claim information|
+4| System displays claim with tag|
 Exception | |
-##### Use Case 3: UserDeleteClaim
-|||
-|----:|-----|
-|Name | UserDeleteClaim|
-|Actor | User|
-Goal | Delete a claim from current claim list | 
-Trigger | User select delete claim function| 
-Precondition | Claim exists| 
-Postcondition | Claim is deleted from list|
-Basic Flow 1| Claim is selected to be deleted by user|
-2| System displays new list after deletion|
-Exception 1||
-##### Use Case 4: UserEditClaim
-|||
-|----:|-----|
-|Name | UserEditClaim|
-|Actor | User|
-Goal | Edit a claim from current claim list | 
-Trigger | User select edit claim function| 
-Precondition | User knows what they want to change| 
-Postcondition | User changes are made to the claim|
-Basic Flow 1| System displays edit/add claim view|
-2| User chooses to either make a change or not to make a change|
-3| User exits edit/add claim view|
-Exception 2| User changes name to be blank or duplicate of another claim|
-2.1|Systems undo's changes and prompts user to enter new claim name|
-2.2|User changes claim end-date to be before claim start date|
-2.3|System undo's changes and prompts user to enter new end-date or start date|
