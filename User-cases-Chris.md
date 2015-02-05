@@ -48,7 +48,7 @@ precondition | at lest one claim with tag on it  |
 postcondition | display a listview for claims with that tag |
 1| Click filter button|
 2| unford the menu with list of options|
-3| Click the name of tag that user want to see |
-4| System present a list of claims with that tag |
+3| Click the one or more name of tag that user want to see |
+4| System present a list of claims with thoses tags |
 Exception||
 2| There are no any tags added into the menu.
