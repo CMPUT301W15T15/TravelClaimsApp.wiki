@@ -8,7 +8,7 @@
 * UserDeletePhoto
 
 |||
-|----|-----|
+|----:|-----|
 |Name | userRemoveTag|
 |Actor | User|
 Goal | To remove tag | 
@@ -24,7 +24,7 @@ Exception||
 1|claim does not have a tag.
 
 |||
-|----|-----|
+|----:|-----|
 |Name | userRenameTag|
 |Actor | User|
 Goal | To rename a tag on a claim| 
@@ -37,3 +37,18 @@ postcondition | the claim  with a tag |
 4| System present that tag has been removed|
 Exception||
 1|claim does not have a tag.
+
+|||
+|----:|-----|
+|Name | userFilterTag|
+|Actor | User|
+Goal | To show the claims with a specific tag that user selected| 
+Trigger | User select filter and select a name of tag | 
+precondition | at lest one claim with tag on it  | 
+postcondition | display a listview for claims with that tag |
+1| Click filter button|
+2| unford the menu with list of options|
+3| Click the name of tag that user want to see |
+4| System present a list of claims with that tag |
+Exception||
+2| There are no any tags added into the menu.
