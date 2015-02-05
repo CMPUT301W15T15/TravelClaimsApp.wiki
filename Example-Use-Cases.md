@@ -15,12 +15,12 @@
 * UserDeletePhoto
 * **Bo:**
 * UserSubmitClaim
-* UserApproverViewApprove comment
-* userApproverViewClaim
-* userApproverViewReceipt 
-* userApproverCommentsClaim
-* userApproverReturnsClaim
-* userApprovesApprovesClaim
+* UserViewsClaimComments
+* ApproverViewClaim
+* ApproverViewReceipt 
+* ApproverCommentsClaim
+* ApproverReturnsClaim
+* ApprovesApprovesClaim
 
 ##### Use Case 1 Example
 |||
