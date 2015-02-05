@@ -35,17 +35,33 @@ Postcondition | Tag is added to claim|
 Basic Flow 1| System displays add tag view |
 2| User selects tag from list of current or enters new tag name|
 3| User selects add tag|
-3| System displays tag with claim information|
+4| System displays tag with claim information|
 Exception | |
 ##### Use Case 3: UserDeleteClaim
 |||
 |----:|-----|
 |Name | UserDeleteClaim|
 |Actor | User|
-Goal | Delete a claim from current list | 
+Goal | Delete a claim from current claim list | 
 Trigger | User select delete claim function| 
-Precondition | Claim exists and is in progress| 
+Precondition | Claim exists| 
 Postcondition | Claim is deleted from list|
 Basic Flow 1| Claim is selected to be deleted by user|
-2| System removes claim from current list|
+2| System displays new list after deletion|
 Exception 1||
+##### Use Case 4: UserEditClaim
+|||
+|----:|-----|
+|Name | UserEditClaim|
+|Actor | User|
+Goal | Edit a claim from current claim list | 
+Trigger | User select edit claim function| 
+Precondition | User knows what they want to change| 
+Postcondition | User changes are made to the claim|
+Basic Flow 1| System displays edit/add claim view|
+2| User chooses to either make a change or not to make a change|
+3| User exits edit/add claim view|
+Exception 2| User changes name to be blank or duplicate of another claim|
+2.1|Systems undo's changes and prompts user to enter new claim name|
+2.2|User changes claim end-date to be before claim start date|
+2.3|System undo's changes and prompts user to enter new end-date or start date|
