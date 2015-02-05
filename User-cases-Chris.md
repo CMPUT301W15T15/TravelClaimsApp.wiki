@@ -31,6 +31,7 @@ Goal | To rename a tag on a claim|
 Trigger | User select rename tage | 
 precondition | seclect a claim with tag on it  | 
 postcondition | the claim  with a tag |
+Basic Flow|
 1| Long click the claim you want to rename the tag|
 2| Pop up menu|
 3| Click "Remove tag" from the menu|
@@ -46,6 +47,7 @@ Goal | To show the claims with a specific tag that user selected|
 Trigger | User select one or more tags | 
 precondition | at lest one claim with tag on it  | 
 postcondition | display a listview for claims with that tag |
+Basic Flow|
 1| Click filter button|
 2| unford the menu with list of options|
 3| Click the one or more name of tag that user want to see |
