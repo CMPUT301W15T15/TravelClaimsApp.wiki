@@ -52,4 +52,4 @@ postcondition | display a listview for claims with that tag |
 4| System present a list of claims with thoses tags |
 Exception||
 2| There are no any tags added into the menu.
-2|All claims don't have any tag.
+2.2|All claims don't have any tags.
