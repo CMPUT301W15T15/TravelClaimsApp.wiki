@@ -51,6 +51,8 @@ Exception 2| User changes name to be blank or duplicate of another claim|
 2.1|Systems undo's changes and prompts user to enter new claim name|
 2.2|User changes claim end-date to be before claim start date|
 2.3|System undo's changes and prompts user to enter new end-date or start date|
+2.4|User changes claim start-date to be after claim end date|
+2.5|System undo's changes and prompts user to enter new end-date or start date|
 ##### Use Case 4: UserAddExpense
 |||
 |----:|-----|
