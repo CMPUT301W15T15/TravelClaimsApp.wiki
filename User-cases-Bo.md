@@ -53,7 +53,7 @@ Exception||
 |----|-----|
 |Name | userApproverViewClaim|
 |Actor | Approver |
-|Goal | approve submitted claims | 
+|Goal | see and approve submitted claims | 
 |Trigger | press one claim which need to be approved | 
 precondition | information all valid, and submit date is in the rule | 
 postcondition | this claim cannot be modified forever, record in the database |
@@ -70,15 +70,14 @@ Exception||
 |----|-----|
 |Name | userApproverViewReceipt |
 |Actor | Approver |
-|Goal | submit one or more claimer | 
-|Trigger | User select remove tage | 
-precondition | seclect a claim with tag on it  | 
-postcondition | the claim no longer has tag |
+|Goal | see each expense item details and Receipt | 
+|Trigger | approver press the expense item when they enter the claim which is after the view of userApproverViewClaim| 
+precondition | this expense is valid and with Receipt | 
+postcondition | return to expense item list |
 Basic Flow|
-1| Long click the claim you want to remove the tag|
-2| Pop up menu and select option named remove tag|
-3| Click "Remove tag" |
-4| System present that tag has been removed|
+1| press one expense item |
+2| show all detail of this expense item in new view with Receipt |
+4| choose return  |
 Exception||
 1|claim does not have a tag.
 
