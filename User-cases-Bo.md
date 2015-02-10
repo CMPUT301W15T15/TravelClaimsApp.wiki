@@ -10,6 +10,7 @@ note draft:
 budget:beyond budget, approver will receive warning.
 submit can choose department boss.
 no need approve or claimer account. (claimer->boss->boss)
+supervisor can edit claim details after approving.
 
 
 |||
@@ -79,53 +80,49 @@ Basic Flow|
 2| show all detail of this expense item in new view with Receipt |
 4| choose return  |
 Exception||
-1|claim does not have a tag.
+1| no exception
 
 |||
 |----|-----|
-|Name | userSubmitClaim|
-|Actor | Claimer|
-|Goal | submit one or more claimer | 
-|Trigger | User select remove tage | 
-precondition | seclect a claim with tag on it  | 
-postcondition | the claim no longer has tag |
+|Name | userApproverCommentsClaim |
+|Actor | Approver |
+|Goal | add comments before approve or reject | 
+|Trigger | choose claim which need to be approved or rejected | 
+precondition | all information is valid | 
+postcondition | rejected or approved claim has comments written by claimer's boss |
 Basic Flow|
-1| Long click the claim you want to remove the tag|
-2| Pop up menu and select option named remove tag|
-3| Click "Remove tag" |
-4| System present that tag has been removed|
+1| press one claim|
+2| add comments at bottom text field|
+3| click reject or approve |
 Exception||
-1|claim does not have a tag.
+3| if choose reject, comment cannot be null 
 
 |||
 |----|-----|
-|Name | userSubmitClaim|
-|Actor | Claimer|
-|Goal | submit one or more claimer | 
-|Trigger | User select remove tage | 
-precondition | seclect a claim with tag on it  | 
-postcondition | the claim no longer has tag |
+|Name | userApproverReturnsClaim |
+|Actor | Approver |
+|Goal | return the claim and mark a returned status | 
+|Trigger | approver press reject(return) button | 
+precondition | claim is a submitted claim | 
+postcondition | claim is returned and has returned status with approver name |
 Basic Flow|
-1| Long click the claim you want to remove the tag|
-2| Pop up menu and select option named remove tag|
-3| Click "Remove tag" |
-4| System present that tag has been removed|
+1| press reject(return) button |
+2| claim is returned with returned status with approver name |
+3| claimer can edit again |
 Exception||
-1|claim does not have a tag.
+2| no exception
 
 |||
 |----|-----|
-|Name | userSubmitClaim|
-|Actor | Claimer|
-|Goal | submit one or more claimer | 
-|Trigger | User select remove tage | 
-precondition | seclect a claim with tag on it  | 
-postcondition | the claim no longer has tag |
+|Name | userApproverApprovesClaim |
+|Actor | Approver |
+|Goal | approve the claim and mark a returned status | 
+|Trigger | approver press approve button | 
+precondition | claim is a submitted claim | 
+postcondition | claim is approved and has approved status with approver name |
 Basic Flow|
-1| Long click the claim you want to remove the tag|
-2| Pop up menu and select option named remove tag|
-3| Click "Remove tag" |
-4| System present that tag has been removed|
+1| press reject(return) button |
+2| claim is returned with returned status with approver name |
+3| claime cannot be edited forever |
 Exception||
-1|claim does not have a tag.
-
+2| no exception
