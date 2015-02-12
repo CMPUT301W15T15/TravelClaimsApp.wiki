@@ -8,6 +8,7 @@
 * UserDeletePhoto
 
 ##### userRemoveTag
+###### TestID: tagListTest-removeTagTest 
 |||
 |----:|-----|
 |Name | userRemoveTag|
@@ -27,8 +28,10 @@ Exception||
 1.1| display message that telling user there is no tag on the claim
 
 ##### userRenameTag
+###### TestID: tagList-renameTagTest
 |||
 |----|-----|
+
 |Name | userRenameTag|
 |Actor | User|
 Goal | To rename a tag on a claim| 
