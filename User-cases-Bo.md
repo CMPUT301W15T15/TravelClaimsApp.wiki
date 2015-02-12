@@ -17,7 +17,7 @@ supervisor can edit claim details after approving.
 |----|-----|
 ||US07.01.01 US07.02.01 US07.03.01 US07.04.01 US07.05.01
 |Name | userSubmitClaim|
-|Actor | Claimer|
+|Actor | user|
 |Goal | submit one or more claimer | 
 |Trigger | User select claimers | 
 precondition | select a claim with all valid information | 
