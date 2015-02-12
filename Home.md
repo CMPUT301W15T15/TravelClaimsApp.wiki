@@ -1,10 +1,8 @@
 Welcome to the TravelClaimsApp wiki!
 
-CMPUT 301 Team 15 wiki - Everybody make a edit.
+CMPUT 301 Team 15 wiki 
 
-Henry's Edit
-
-Jon's Edit - I'll be doing a bunch a wiki edits for bit
+Sean's A1 video  http://youtu.be/3XQLkRiImUA
 
 
 
