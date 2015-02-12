@@ -3,8 +3,8 @@
 * userApproverViewClaim (same process as View Approve without no reject or approve button)
 * userApproverViewReceipt 
 * userApproverCommentsClaim
-* userApproverReturnsClaim
-* userApprovesApprovesClaim
+* userApproverReturnsClaim (same process as CommentsClaim)
+* userApprovesApprovesClaim (same process as CommentsClaim)
 
 note draft:
 budget:beyond budget, approver will receive warning.
@@ -15,114 +15,73 @@ supervisor can edit claim details after approving.
 
 |||
 |----|-----|
+||US07.01.01 US07.02.01 US07.03.01 US07.04.01 US07.05.01
 |Name | userSubmitClaim|
 |Actor | Claimer|
 |Goal | submit one or more claimer | 
-|Trigger | User select remove tage | 
+|Trigger | User select claimers | 
 precondition | select a claim with all valid information | 
 postcondition | this claim cannot be modified after being submitted |
 Basic Flow|
-1| click submit botton|
-2| pop up all claims|
-3| choose all claims which need to be submitted|
-4| presss submit|
+1| choose claim by press |
+2| view claim details|
+3| press edit/submit/tag button on the buttom |
 Exception||
-1|claim has no valid information.
+3.1| if choose submit, show visual warning when some information is invalid or incomplete.|
+3.2| if claim status is submitted or approved, cannot edit or submit except tag button|
+3.3| if claim status is returned or process, can edit or submit|
 
 
 |||
 |----|-----|
+||US08.01.01 US08.02.01 US08.03.01
 |Name | UserApproverViewApprove|
 |Actor | Approver |
 |Goal | approve submitted claims | 
 |Trigger | press one claim which need to be approved | 
-precondition | information all valid, and submit date is in the rule | 
-postcondition | this claim cannot be modified forever, record in the database |
-Basic Flow|
+|precondition | information all valid, and submit date is in the rule | 
+|postcondition | show all information about the claim and expense details|
+|Basic Flow|
 1| press waiting list|
-2| show all submitted claim, sorted by start date of the travel |
-3| choose the claim |
-4| show all information about this claim |
-5| on the bottom of the screen, choose reject or approve. |
-6| choose or fill in approve or reject comments. |
-7| press done |
+2| show all submitted claim for approval purpose with details(name, date, destination,claim status,total currency,approver name) sorted by start date of the travel |
+3| choose one claim |
+4| show all information about this claim in most details|
+5| also show list of expense items below |
 Exception||
-3| pop-up warning if one or more expense item is out of budget 
+| 
 
 
 |||
 |----|-----|
-|Name | userApproverViewClaim|
-|Actor | Approver |
-|Goal | see and approve submitted claims | 
-|Trigger | press one claim which need to be approved | 
-precondition | information all valid, and submit date is in the rule | 
-postcondition | this claim cannot be modified forever, record in the database |
-Basic Flow|
-1| press waiting list|
-2| show all submitted claim, sorted by start date of the travel|
-3| show all information about this claim|
-4| on the bottom of the screen, choose reject or approve. |
-Exception||
-3| pop-up warning if one or more expense item is out of budget 
-
-
-|||
-|----|-----|
+||US08.04.01 US08.05.01 
 |Name | userApproverViewReceipt |
 |Actor | Approver |
 |Goal | see each expense item details and Receipt | 
-|Trigger | approver press the expense item when they enter the claim which is after the view of userApproverViewClaim| 
-precondition | this expense is valid and with Receipt | 
-postcondition | return to expense item list |
+|Trigger | press one expense item | 
+precondition | this expense is valid | 
+postcondition | view receipt |
 Basic Flow|
 1| press one expense item |
 2| show all detail of this expense item in new view with Receipt |
-4| choose return  |
+3| press return, go back to expense item list |
 Exception||
-1| no exception
+2| if no receipt, show no receipt mark | 
 
 |||
 |----|-----|
+||US08.06.01 US08.07.01 US08.08.01
 |Name | userApproverCommentsClaim |
 |Actor | Approver |
 |Goal | add comments before approve or reject | 
-|Trigger | choose claim which need to be approved or rejected | 
+|Trigger | enter one claim ready to approve or return | 
 precondition | all information is valid | 
-postcondition | rejected or approved claim has comments written by claimer's boss |
+postcondition | return or approve claim with comments written by approver |
 Basic Flow|
 1| press one claim|
 2| add comments at bottom text field|
-3| click reject or approve |
+3| click return or approve |
+4| change claim status |
 Exception||
-3| if choose reject, comment cannot be null 
-
-|||
-|----|-----|
-|Name | userApproverReturnsClaim |
-|Actor | Approver |
-|Goal | return the claim and mark a returned status | 
-|Trigger | approver press reject(return) button | 
-precondition | claim is a submitted claim | 
-postcondition | claim is returned and has returned status with approver name |
-Basic Flow|
-1| press reject(return) button |
-2| claim is returned with returned status with approver name |
-3| claimer can edit again |
-Exception||
-2| no exception
-
-|||
-|----|-----|
-|Name | userApproverApprovesClaim |
-|Actor | Approver |
-|Goal | approve the claim and mark a returned status | 
-|Trigger | approver press approve button | 
-precondition | claim is a submitted claim | 
-postcondition | claim is approved and has approved status with approver name |
-Basic Flow|
-1| press reject(return) button |
-2| claim is returned with returned status with approver name |
-3| claime cannot be edited forever |
-Exception||
-2| no exception
+3.1| if choose return, comment cannot be null |
+3.2| cannot return or approve the claim which has been approved |
+3.3| if claim status was returned or approved, cannot approve or return |
