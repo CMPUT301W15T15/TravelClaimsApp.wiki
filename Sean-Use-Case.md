@@ -98,7 +98,7 @@ Exception 2| User changes name to be blank or duplicate of another expense|
 2.1|Systems undo's changes and prompts user to enter new claim name|
  
 ##### Use Case 7: UserAddTag
-Test number: # tagListTest-addTagTest #1
+##### Test number: # tagListTest-addTagTest #1
 |||
 |----:|-----|
 |Name | UserAddTag|
