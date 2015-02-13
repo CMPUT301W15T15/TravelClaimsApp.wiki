@@ -1,3 +1,4 @@
+Use Cases 8-14
 * UserSubmitClaim
 * UserApproverViewApprove
 * userApproverViewClaim (same process as View Approve without no reject or approve button)
