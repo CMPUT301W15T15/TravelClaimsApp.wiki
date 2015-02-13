@@ -1,6 +1,6 @@
 Use Cases will go here:
 
-##### Use Case 1: UserAddClaim
+##### 1. Use Case: UserAddClaim
 |||
 |----:|-----|
 |Name | UserAddClaim|
@@ -18,7 +18,7 @@ Exception 1| Claim name already exists |
 1.2| Give user option to change name or discard claim
 3|Empty name field |
 3.1 |System displays message telling user to enter name  
-##### Use Case 2: UserDeleteClaim
+##### 2. Use Case 2: UserDeleteClaim
 |||
 |----:|-----|
 |Name | UserDeleteClaim|
