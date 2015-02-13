@@ -87,7 +87,7 @@ Exception||
 3.1|Display a message that telling the user this expense item has already flaged.
 
 #####UserTakePhotoOfReceipt
-######TestID:takePhotoTest
+######TestID:takePhotoTest-takePhotoTest
 |||
 |----:|-----|
 |Name | UserTakePhotoOfReceipt|
@@ -110,7 +110,7 @@ Exception||
 
 
 #####UserViewReciept
-######TestID:viewPhotoTest
+######TestID:takePhotoTest-viewPhotoTest
 |||
 |----:|-----|
 |Name | UserViewReciept|
@@ -128,7 +128,7 @@ Exception||
 1.1|click on "photo" and add a picture of receipt
 
 #####UserDeletePhoto
-######TestID:deletePhotoTest
+######TestID:takePhotoTest-deletePhotoTest
 |||
 |----:|-----|
 |Name | UserDeletePhoto|
