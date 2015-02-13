@@ -9,7 +9,7 @@
 8. [UserRemoveTag](#userremovetag)
 9. [UserRenameTag](#userrenametag)
 10. [UserFilterTag](#userfiltertag)
-11. [UserFlagExpense](#userflagtag)
+11. [UserFlagExpense](#userflagexpense)
 12. [UserTakePhotoOfReceipt](#usertakephotoofreceipt)
 13. [UserViewReceipt](#userviewreceipt)
 14. [UserDeletePhoto](#userdeletephoto)
