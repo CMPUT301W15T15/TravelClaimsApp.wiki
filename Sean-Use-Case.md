@@ -1,4 +1,5 @@
-Use Cases 1-7\n
+Use Cases 1-7
+
 UserAddExpense
 * UserAddTag
 * UserDeleteExpense
