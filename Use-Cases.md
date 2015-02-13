@@ -124,8 +124,8 @@ Basic Flow 1| System displays edit/add expense view|
 3| User exits edit/add expense view|
 Exception 2| User changes name to be blank or duplicate of another expense|
 2.1|Systems undo's changes and prompts user to enter new claim name|
-|Test Cases||
-|User Stories|US04.02.01, US04.03.01|
+|Test Cases|EditExpenseTest#1, EditExpenseUITest#1-5|
+|User Stories|US04.02.01, US04.03.01, US04.06.01|
  
 ## UserAddTag
 |Use Case 7||
