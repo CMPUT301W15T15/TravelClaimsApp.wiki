@@ -1,7 +1,25 @@
-Use Cases will go here:
+# Table of Contents
+1. [UserAddClaim](#useraddclaim)
+2. [UserDeleteClaim](#userdeleteclaim)
+3. [UserEditClaim](#usereditclaim)
+4. [UserAddExpense](#useraddexpense)
+5. [UserDeleteExpense](#userdeleteexpense)
+6. [UserEditExpense](#usereditexpense)
+7. [UserAddTag](#useraddtag)
+8. [UserRemoveTag](#userremovetag)
+9. [UserRenameTag](#userrenametag)
+10. [UserFilterTag](#userfiltertag)
+11. [UserFlagExpense](#userflagtag)
+12. [UserTakePhotoOfReceipt](#usertakephotoofreceipt)
+13. [UserViewReceipt](#userviewreceipt)
+14. [UserDeletePhoto](#userdeletephoto)
+15. [UserSubmitClaim](#usersubmitclaim)
+16. [ApproverViewClaim](#approverviewclaim)
+17. [ApproverViewReceipt](#approverviewreceipt)
+18. [ApproverCommentsClaim](#approvercommentsclaim)
 
-##### 1. Use Case: UserAddClaim
-|||
+## UserAddClaim
+|Use Case 1||
 |----:|-----|
 |Name | UserAddClaim|
 |Actor | User|
@@ -18,8 +36,8 @@ Exception 1| Claim name already exists |
 1.2| Give user option to change name or discard claim
 3|Empty name field |
 3.1 |System displays message telling user to enter name  
-##### 2. Use Case 2: UserDeleteClaim
-|||
+## UserDeleteClaim
+|Use Case 2||
 |----:|-----|
 |Name | UserDeleteClaim|
 |Actor | User|
@@ -30,8 +48,9 @@ Postcondition | Claim is deleted from list|
 Basic Flow 1| Claim is selected to be deleted by user|
 2| System displays new list after deletion|
 Exception 1||
-##### Use Case 3: UserEditClaim
-|||
+
+## UserEditClaim
+|Use Case 3||
 |----:|-----|
 |Name | UserEditClaim|
 |Actor | User|
@@ -48,9 +67,10 @@ Exception 2| User changes name to be blank or duplicate of another claim|
 2.3|System undo's changes and prompts user to enter new end-date or start date|
 2.4|User changes claim start-date to be after claim end date|
 2.5|System undo's changes and prompts user to enter new end-date or start date|
-##### Use Case 4: UserAddExpense
+
+## UserAddExpense
 ######Tests: AddExpenseTest#1
-|||
+|Use Case 4||
 |----:|-----|
 |Name | UserAddExpense|
 |Actor | User|
@@ -66,8 +86,9 @@ Exception 2| Expense name already exists |
 2.1| System prompts user to change name|
 2.2| Expense name is left blank|
 2.3|System prompts user to input expense name|
-##### Use Case 5: UserDeleteExpense
-|||
+
+## UserDeleteExpense
+|Use Case 5||
 |----:|-----|
 |Name | UserDeleteExpense|
 |Actor | User|
@@ -78,8 +99,9 @@ Postcondition | Expense is deleted from claim|
 Basic Flow 1| User selects the expense to be deleted|
 2| System deletes expense and displays new expense list|
 Exception | |
-##### Use Case 6: UserEditExpense
-|||
+
+## Use Case: UserEditExpense
+|Use Case 6||
 |----:|-----|
 |Name | UserEditExpense|
 |Actor | User|
@@ -93,9 +115,9 @@ Basic Flow 1| System displays edit/add expense view|
 Exception 2| User changes name to be blank or duplicate of another expense|
 2.1|Systems undo's changes and prompts user to enter new claim name|
  
-##### Use Case 7: UserAddTag
+## UserAddTag
 ##### Test number: # tagListTest-addTagTest #1
-|||
+|Use Case 7||
 |----:|-----|
 |Name | UserAddTag|
 |Actor | User|
@@ -109,9 +131,9 @@ Basic Flow 1| System displays add tag view |
 4| System displays claim with tag|
 Exception | |
 
-##### Use Case 8: UserRemoveTag
+## UserRemoveTag
 ###### TestID: tagListTest-removeTagTest 
-|||
+|Use Case 8||
 |----:|-----|
 |Name | UserRemoveTag|
 |Actor | User|
@@ -129,9 +151,9 @@ Exception||
 1|claim does not have a tag.
 1.1| display message that telling user there is no tag on the claim
 
-##### Use Case 9: UserRenameTag
+## UserRenameTag
 ###### TestID: tagList-renameTagTest
-|||
+|Use Case 9||
 |----:|-----|
 |Name | UserRenameTag|
 |Actor | User|
@@ -148,8 +170,8 @@ Exception||
 1|claim does not have a tag.|
 1.1| display message that telling user there is no tag on the claim|
 
-##### Use Case 10: UserFilterTag
-|||
+## UserFilterTag
+|Use Case 10||
 |----:|-----|
 |Name | UserFilterTag|
 |Actor | User|UserDeletePhoto
@@ -168,8 +190,8 @@ Exception||
 2.2|All claims don't have any tags but there are tags in the menu.
 2.3|Display the message that telling the user that there is no tag on any claim.
 
-##### Use Case 11: UserFlagExpense
-|||
+## UserFlagExpense
+|Use Case 11||
 |----:|-----|
 |Name | UserFlagExpense|
 |Actor | User|
@@ -186,9 +208,9 @@ Exception||
 3| This expense item has already been flaged.
 3.1|Display a message that telling the user this expense item has already flaged.
 
-##### Use Case 12: UserTakePhotoOfReceipt
+## UserTakePhotoOfReceipt
 ######TestID:takePhotoTest-takePhotoTest
-|||
+|Use Case 12||
 |----:|-----|
 |Name | UserTakePhotoOfReceipt|
 |Actor | User|
@@ -208,12 +230,11 @@ Exception||
 2|Camera errors
 2.1| relaunch the campera app
 
-
-##### Use Case 13: UserViewReciept
+## UserViewReceipt
 ######TestID:takePhotoTest-viewPhotoTest
-|||
+|Use Case 13||
 |----:|-----|
-|Name | UserViewReciept|
+|Name | UserViewReceipt|
 |Actor | User|
 Goal | to check the receipt| 
 Trigger | click on the picture| 
@@ -227,9 +248,9 @@ Exception||
 1| there is no photo attach on the expense.
 1.1|click on "photo" and add a picture of receipt
 
-##### Use Case 14: UserDeletePhoto
+## UserDeletePhoto
 ######TestID:takePhotoTest-deletePhotoTest
-|||
+|Use Case 14||
 |----:|-----|
 |Name | UserDeletePhoto|
 |Actor | User|
@@ -245,3 +266,79 @@ Basic Flow|
 Exception||
 1| the photo is already exits.
 1.1|Display a message that telling the user "if you want replace the photo please press yes."
+
+## UserSubmitClaim
+|Use Case 15||
+|----:|-----|
+||US07.01.01 US07.02.01 US07.03.01 US07.04.01 US07.05.01
+|Name | UserSubmitClaim|
+|Actor | user|
+|Goal | submit one or more claimer | 
+|Trigger | User select claimers | 
+precondition | select a claim with all valid information | 
+postcondition | this claim cannot be modified after being submitted |
+Basic Flow|
+1| choose claim by press |
+2| view claim details|
+3| press edit/submit/tag button on the buttom |
+Exception||
+3.1| if choose submit, show visual warning when some information is invalid or incomplete.|
+3.2| if claim status is submitted or approved, cannot edit or submit except tag button|
+3.3| if claim status is returned or process, can edit or submit|
+
+## ApproverViewClaim
+|Use Case 16||
+|----|-----|
+||US08.01.01 US08.02.01 US08.03.01
+|Name | ApproverViewClaim|
+|Actor | Approver |
+|Goal | approve submitted claims | 
+|Trigger | press one claim which need to be approved | 
+|precondition | information all valid, and submit date is in the rule | 
+|postcondition | show all information about the claim and expense details|
+|Basic Flow|
+1| press waiting list|
+2| show all submitted claim for approval purpose with details(name, date, destination,claim status,total currency,approver name) sorted by start date of the travel |
+3| choose one claim |
+4| show all information about this claim in most details|
+5| also show list of expense items below |
+Exception||
+| 
+
+## ApproverViewReceipt
+|Use Case 17||
+|----|-----|
+||US08.04.01 US08.05.01 
+|Name | ApproverViewReceipt |
+|Actor | Approver |
+|Goal | see each expense item details and Receipt | 
+|Trigger | press one expense item | 
+precondition | this expense is valid | 
+postcondition | view receipt |
+Basic Flow|
+1| press one expense item |
+2| show all detail of this expense item in new view with Receipt |
+3| press return, go back to expense item list |
+Exception||
+2| if no receipt, show no receipt mark | 
+
+## ApproverCommentsClaim
+|Use Case 18||
+|----|-----|
+||US08.06.01 US08.07.01 US08.08.01
+|Name | ApproverCommentsClaim |
+|Actor | Approver |
+|Goal | add comments before approve or reject | 
+|Trigger | enter one claim ready to approve or return | 
+precondition | all information is valid | 
+postcondition | return or approve claim with comments written by approver |
+Basic Flow|
+1| press one claim|
+2| add comments at bottom text field|
+3| click return or approve |
+4| change claim status |
+Exception||
+3.1| if choose return, comment cannot be null |
+3.2| cannot return or approve the claim which has been approved |
+3.3| if claim status was returned or approved, cannot approve or return |
+
