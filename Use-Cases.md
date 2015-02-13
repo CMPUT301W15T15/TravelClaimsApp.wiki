@@ -289,7 +289,7 @@ Basic Flow 1| choose claim by press |
 Exception 3.1| if choose submit, show visual warning when some information is invalid or incomplete.|
 3.2| if claim status is submitted or approved, cannot edit or submit except tag button|
 3.3| if claim status is returned or process, can edit or submit|
-|Test Cases||
+|Test Cases|UserSubmitTest #1, SubmitStatusTest #1, SubmitStatusTest #2|
 |User Stories|US07.01.01, US07.02.01, US07.03.01, US07.04.01, US07.05.01|
 
 ## ApproverViewClaim
@@ -307,7 +307,7 @@ Exception 3.1| if choose submit, show visual warning when some information is in
 4| show all information about this claim in most details|
 5| also show list of expense items below |
 Exception||
-|Test Cases||
+|Test Cases|ApproveViewTest #1, ApproveViewTest #2, ApproveViewTest #3, ApproveViewTest #4|
 |User Stories|US08.01.01, US08.02.01, US08.03.01|
 
 ## ApproverViewReceipt
@@ -323,7 +323,7 @@ Basic Flow 1| press one expense item |
 2| show all detail of this expense item in new view with Receipt |
 3| press return, go back to expense item list |
 Exception 2| if no receipt, show no receipt mark | 
-|Test Cases||
+|Test Cases|ReceiptViewTest #1 |
 |User Stories|US08.04.01, US08.05.01 |
 
 ## ApproverCommentsClaim
@@ -342,6 +342,6 @@ Basic Flow 1| press one claim|
 Exception 3.1| if choose return, comment cannot be null |
 3.2| cannot return or approve the claim which has been approved |
 3.3| if claim status was returned or approved, cannot approve or return |
-|Test Cases||
+|Test Cases|ApproveCheckTest #1, ApproveCheckTest #2|
 |User Stories|US08.06.01, US08.07.01, US08.08.01|
 
