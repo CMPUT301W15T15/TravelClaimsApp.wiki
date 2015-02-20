@@ -278,19 +278,20 @@ Exception 1| the photo is already exits.
 |Use Case 15||
 |----:|-----|
 |Name | UserSubmitClaim|
-|Actor | user|
-|Goal | submit one or more claimer | 
-|Trigger | User select claimers | 
-precondition | select a claim with all valid information | 
-postcondition | this claim cannot be modified after being submitted |
-Basic Flow 1| choose claim by press |
-2| view claim details|
-3| press edit/submit/tag button on the buttom |
-Exception 3.1| if choose submit, show visual warning when some information is invalid or incomplete.|
-3.2| if claim status is submitted or approved, cannot edit or submit except tag button|
-3.3| if claim status is returned or process, can edit or submit|
+|Actor | User|
+|Goal | Submit a claim| 
+|Trigger | User selects submit claim| 
+precondition | Claim exists and user wants to submit| 
+postcondition | Claim sent to approver. This claim cannot be modified after being submitted |
+Basic Flow 1| Choose claim by clicking |
+2| View claim details|
+3| Press submit button |
+4| System displays claim as submitted|
+Exception 3.1| If choose submit, and some information is invalid or incomplete.|
+|3.2| Display dialog telling user that claim has some fields incomplete|
+|3.3| User can choose to submit incomplete claim or cancel|
 |Test Cases|UserSubmitTest #1, SubmitStatusTest #1, SubmitStatusTest #2|
-|User Stories|US07.01.01, US07.02.01, US07.03.01, US07.04.01, US07.05.01|
+|User Stories|US07.01.01, US07.02.01|
 
 ## ApproverViewClaim
 |Use Case 16||
