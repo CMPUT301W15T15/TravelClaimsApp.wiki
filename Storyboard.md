@@ -36,8 +36,9 @@ First click the menu button, then click Logout. You will then be at the login sc
 ## CreateClaim  
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim1.png "Click Create Claim")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim2.png "Edit Claim View") 
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim3.png "Click on a Date")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim3.png "Click on a Date")  
+First click on Create Claim from the ClaimList View, then you can add the details of your claim.  
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim4.png "Select a Date") 
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim5.png "Click Apply") 
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim6i.png "Expense List View")  
-First click on Create Claim from the ClaimList View, then you can add the details of your claim. Clicking on a date will pop up a dialog to select a date. Once finished, click Apply, then you will be taken to the Expense List View.
+Clicking on a date will pop up a dialog to select a date. Once finished, click Apply, then you will be taken to the Expense List View.
