@@ -70,7 +70,7 @@ First click the claim you would like to delete, then click Delete. The claim wil
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TakePhoto.png "Take Photo")  
 First click on Create Claim from the ClaimList View, then you can add the details of your claim.  
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ApplyExpense.png "Click Apply") 
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ExpenseAdded.png "Expense Added")  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/AddedExpense.png "Expense Added")  
 Clicking on a date will pop up a dialog to select a date. Once finished, click Apply, then you will be taken to the Expense List View.
 
 
