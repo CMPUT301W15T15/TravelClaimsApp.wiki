@@ -11,7 +11,7 @@
 10. [BackToClaims](#backtoclaims)
 11. [Search](#search)
 12. [SubmitClaim](#submitclaim)
-13. [SwitchToApprove](#switchtoapprover)
+13. [SwitchToApprover](#switchtoapprover)
 14. [ApproveClaim](#approveclaim)
 15. [ReturnClaim](#returnclaim)
 
