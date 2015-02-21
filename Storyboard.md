@@ -34,9 +34,10 @@ First click the menu button, then click Logout. You will then be at the login sc
 
 
 ## CreateClaim  
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim1.png "Click Menu")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim2.png "Click Menu") 
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim3.png "Click Menu") 
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim4.png "Click Menu") 
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim5.png "Click Menu")  
-First click the menu button, then click Logout. You will then be at the login screen.
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim1.png "Click Create Claim")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim2.png "Edit Claim View") 
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim3.png "Click on a Date")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim4.png "Select a Date") 
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim5.png "Click Apply") 
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim6.png "Expense List View")  
+First click on Create Claim from the ClaimList View, then click Logout. You will then be at the login screen.
