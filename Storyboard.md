@@ -5,7 +5,7 @@
 4. [CreateClaim](#createclaim)
 5. [EditClaim](#editclaim)
 6. [DeleteClaim](#deleteclaim)
-7. [CreateExpense](#createexpense)
+7. [AddExpense](#addexpense)
 8. [EditExpense](#editexpense)
 9. [DeleteExpense](#deleteexpense)
 
@@ -60,5 +60,30 @@ First click the claim you would like to edit, then click Edit. You will be taken
 ## DeleteClaim  
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ClickClaim.png "Click Claim")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/DeleteClaim.png "Click Delete")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/EmptyClaimList.png "Claim Deleted")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/EmptyClaimList.png "Claim Deleted")  
+First click the claim you would like to delete, then click Delete. The claim will then be removed from the list.
+
+
+## AddExpense  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/AddExpense.png "Click Add Expense")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ClickPhoto.png "Edit Expense View, Add Photo") 
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TakePhoto.png "Take Photo")  
+First click on Create Claim from the ClaimList View, then you can add the details of your claim.  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ApplyExpense.png "Click Apply") 
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ExpenseAdded.png "Expense Added")  
+Clicking on a date will pop up a dialog to select a date. Once finished, click Apply, then you will be taken to the Expense List View.
+
+
+## EditExpense 
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ClickClaim.png "Click Claim")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/EditClaim.png "Click Edit")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim5.png "Edit Claim View")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim6i.png "Expense List View")  
 First click the claim you would like to edit, then click Edit. You will be taken to the EditClaim view. Once finished and Apply is clicked, you will be taken to the ExpenseList view to further manipulate expenses of the claim. 
+
+
+## DeleteExpense  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ClickClaim.png "Click Claim")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/DeleteClaim.png "Click Delete")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/EmptyClaimList.png "Claim Deleted")  
+First click the claim you would like to delete, then click Delete. The claim will then be removed from the list.
