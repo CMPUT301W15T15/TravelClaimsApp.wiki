@@ -3,6 +3,11 @@
 2. [Login](#login)
 3. [Logout](#logout) 
 4. [CreateClaim](#createclaim)
+5. [EditClaim](#editclaim)
+6. [DeleteClaim](#deleteclaim)
+7. [CreateExpense](#createexpense)
+8. [EditExpense](#editexpense)
+9. [DeleteExpense](#deleteexpense)
 
 
 ## CreateUserAccount  
@@ -42,3 +47,17 @@ First click on Create Claim from the ClaimList View, then you can add the detail
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim5.png "Click Apply") 
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim6i.png "Expense List View")  
 Clicking on a date will pop up a dialog to select a date. Once finished, click Apply, then you will be taken to the Expense List View.
+
+
+## EditClaim  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ClaimListMenu.png "Click Menu")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Logout.png "Click Logout")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateUserAccount1.png "Start Login Screen")    
+First click the menu button, then click Logout. You will then be at the login screen.
+
+
+## DeleteClaim  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ClaimListMenu.png "Click Menu")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Logout.png "Click Logout")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateUserAccount1.png "Start Login Screen")    
+First click the menu button, then click Logout. You will then be at the login screen.
