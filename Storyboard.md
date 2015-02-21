@@ -1,7 +1,8 @@
 ## Table of Content
 1. [CreateUserAccount](#createuseraccount)
 2. [Login](#login)
-3. [Logout](#logout)
+3. [Logout](#logout) 
+4. [CreateClaim](#createclaim)
 
 
 ## CreateUserAccount  
@@ -29,4 +30,13 @@ Enter your username and password, then click Login. You will then be taken to th
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ClaimListMenu.png "Click Menu")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Logout.png "Click Logout")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateUserAccount1.png "Start Login Screen")    
+First click the menu button, then click Logout. You will then be at the login screen.
+
+
+## CreateClaim  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim1.png "Click Menu")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim2.png "Click Menu") 
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim3.png "Click Menu") 
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim4.png "Click Menu") 
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim5.png "Click Menu")  
 First click the menu button, then click Logout. You will then be at the login screen.
