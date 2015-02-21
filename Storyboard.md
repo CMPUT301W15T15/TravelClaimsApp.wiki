@@ -60,5 +60,5 @@ First click the claim you would like to edit, then click Edit. You will be taken
 ## DeleteClaim  
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ClickClaim.png "Click Claim")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/DeleteClaim.png "Click Delete")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim1.png "Claim Deleted")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/EmptyClaimList.png "Claim Deleted")
 First click the claim you would like to edit, then click Edit. You will be taken to the EditClaim view. Once finished and Apply is clicked, you will be taken to the ExpenseList view to further manipulate expenses of the claim. 
