@@ -14,3 +14,9 @@ From the Starting Login Screen, click on the menu button, then click on the New 
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateUserAccount7.png "Click Create")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateUserAccount1.png "Login Screen")  
 Select your username and password, then select your Approvers. Click Add for each Approver. When finished, click create. Then login as normal.
+
+
+## Login  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateUserAccount1.png "Start Login Screen")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Login.png "Click Menu")    
+Enter your username and password, then click Login. You will then be taken to the Claimant Claim List View.
