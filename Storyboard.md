@@ -8,6 +8,12 @@
 7. [AddExpense](#addexpense)
 8. [EditExpense](#editexpense)
 9. [DeleteExpense](#deleteexpense)
+10. [BackToClaims](#backtoclaims)
+11. [Search](#search)
+12. [SubmitClaim](#submitclaim)
+13. [SwitchToApprove](#switchtoapprover)
+14. [ApproveClaim](#approveclaim)
+15. [ReturnClaim](#returnclaim)
 
 
 ## CreateUserAccount  
