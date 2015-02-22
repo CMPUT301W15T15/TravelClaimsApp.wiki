@@ -118,6 +118,6 @@ Click the claim you wanted and appear in the Claim Edit View or Search again.
 
 ## SubmitClaim  
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Submit1.png "Click Menu")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Submit2.png "Click Claim")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim1.png "Claim List View")  
-From another view like the Expense List View, click the menu button and click Claims to return to the Claim List View.  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Submit2.png "Click Submit")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/EmptyClaimList.png "Claim List View")  
+From the Edit Claim View, click the menu button and click Submit to submit a this claim for approval. After you will be taken to the Claim List View.  
