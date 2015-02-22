@@ -96,21 +96,21 @@ First click the expense you would like to delete, then click Delete. The expense
 
 
 ## BackToClaims  
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim1.png "Click Expense")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim2.png "Click Delete")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim3.png "Expense Deleted")  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim1.png "Click Menu")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim2.png "Click Claim")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim3.png "Claim List View")  
 From another view like the Expense List View, click the menu button and click Claims to return to the Claim List View.
 
 
 ## TagSearch
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch1.png "Click Expense")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch2.png "Click Expense")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch3.png "Click Expense")  
-First click the click the menu button, and select Search. Then click Tag Search to select a tag.  
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch4.png "Click Expense")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch5.png "Click Expense")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch6.png "Click Expense")  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch1.png "Click Menu")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch2.png "Click Search")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch3.png "Click Search Tags")  
+First click the click the menu button, and select Search. Then click Search Tags to select a tag.  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch4.png "Select Tag")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch5.png "Click Add")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch6.png "Click Search")  
 Once you have your tag selected, click Add to add the tag to the search filter. Once your tags have been added, click Search.  
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch7.png "Click Expense")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim2.png "Click Expense")  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch7.png "Click Claim")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim2.png "Click Claim Edit View")  
 Click the claim you wanted and appear in the Claim Edit View or Search again.  
