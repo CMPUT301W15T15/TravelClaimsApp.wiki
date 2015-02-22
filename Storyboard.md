@@ -92,7 +92,14 @@ First click the Expense you would like to edit, then click Edit. You will be tak
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ClickExpense.png "Click Expense")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/DeleteExpense.png "Click Delete")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim6i.png "Expense Deleted")  
-First click the expense you would like to delete, then click Delete. The expense will then be removed from the list.
+First click the expense you would like to delete, then click Delete. The expense will then be removed from the list. 
+
+
+## BackToClaims  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim1.png "Click Expense")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim2.png "Click Delete")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim3.png "Expense Deleted")  
+From another view like the Expense List View, click the menu button and click Claims to return to the Claim List View.
 
 
 ## TagSearch
