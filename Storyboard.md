@@ -98,9 +98,12 @@ First click the expense you would like to delete, then click Delete. The expense
 ## TagSearch
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch1.png "Click Expense")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch2.png "Click Expense")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch3.png "Click Expense")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch3.png "Click Expense")  
+First click the click the menu button, and select Search. Then click Tag Search to select a tag.
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch4.png "Click Expense")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch5.png "Click Expense")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch6.png "Click Expense")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch7.png "Click Expense")  
-First click the expense you would like to delete, then click Delete. The expense will then be removed from the list.
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch6.png "Click Expense")  
+Once you have your tag selected, click Add to add the tag to the search filter. Once your tags have been added, click Search.
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch7.png "Click Expense")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim2.png "Click Expense")  
+Click the claim you wanted and appear in the Claim Edit View or Search again.
