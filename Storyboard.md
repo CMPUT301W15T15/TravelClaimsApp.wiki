@@ -12,8 +12,9 @@
 11. [TagSearch](#tagsearch)
 12. [SubmitClaim](#submitclaim)
 13. [SwitchToApprover](#switchtoapprover)
-14. [ApproveClaim](#approveclaim)
-15. [ReturnClaim](#returnclaim)
+14. [SwitchToClaimant](#switchtoclaimant)
+15. [ApproveClaim](#approveclaim)
+16. [ReturnClaim](#returnclaim)
 
 
 ## CreateUserAccount  
@@ -120,4 +121,18 @@ Click the claim you wanted and appear in the Claim Edit View or Search again.
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Submit1.png "Click Menu")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Submit2.png "Click Submit")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/EmptyClaimList.png "Claim List View")  
+From the Edit Claim View, click the menu button and click Submit to submit a this claim for approval. After you will be taken to the Claim List View.  
+
+
+## SwitchToApprover  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Submit1.png "Click Menu")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ToApprover.png "Click Approver")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ApproverClaimList.png "Approver Claim List View")  
+From the Edit Claim View, click the menu button and click Submit to submit a this claim for approval. After you will be taken to the Claim List View.  
+
+
+## SwitchToClaimant  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ToClaimant1.png "Click Menu")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ToClaimant2.png "Click Claimant")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim3.png "Claim List View")  
 From the Edit Claim View, click the menu button and click Submit to submit a this claim for approval. After you will be taken to the Claim List View.  
