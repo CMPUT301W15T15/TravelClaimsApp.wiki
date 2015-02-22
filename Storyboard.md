@@ -114,3 +114,10 @@ Once you have your tag selected, click Add to add the tag to the search filter. 
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch7.png "Click Claim")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim2.png "Click Claim Edit View")  
 Click the claim you wanted and appear in the Claim Edit View or Search again.  
+
+
+## SubmitClaim  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Submit1.png "Click Menu")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Submit2.png "Click Claim")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim1.png "Claim List View")  
+From another view like the Expense List View, click the menu button and click Claims to return to the Claim List View.  
