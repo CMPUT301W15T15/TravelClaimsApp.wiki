@@ -9,7 +9,7 @@
 8. [EditExpense](#editexpense)
 9. [DeleteExpense](#deleteexpense)
 10. [BackToClaims](#backtoclaims)
-11. [Search](#search)
+11. [TagSearch](#tagsearch)
 12. [SubmitClaim](#submitclaim)
 13. [SwitchToApprover](#switchtoapprover)
 14. [ApproveClaim](#approveclaim)
@@ -92,4 +92,15 @@ First click the Expense you would like to edit, then click Edit. You will be tak
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ClickExpense.png "Click Expense")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/DeleteExpense.png "Click Delete")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/CreateClaim6i.png "Expense Deleted")  
+First click the expense you would like to delete, then click Delete. The expense will then be removed from the list.
+
+
+## TagSearch
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch1.png "Click Expense")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch2.png "Click Expense")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch3.png "Click Expense")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch4.png "Click Expense")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch5.png "Click Expense")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch6.png "Click Expense")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/TagSearch7.png "Click Expense")  
 First click the expense you would like to delete, then click Delete. The expense will then be removed from the list.
