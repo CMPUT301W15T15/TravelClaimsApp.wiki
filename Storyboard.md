@@ -139,17 +139,17 @@ From an approver view, click the menu button and click Claimant. You will be tak
 
 
 ## ApproveClaim  
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve1.png "Click Menu")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve2.png "Click Claimant")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve3.png "Claim List View")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/After.png "Claim List View")  
-From an approver view, click the menu button and click Claimant. You will be taken to the Claim List View, now acting in a Claimant's role.  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve1.png "Click Claim")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve2.png "Click Menu")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve3.png "Click Approve")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/After.png "Claim has been approved")  
+As an approver, click on a claim and be take to the Approver Expense List View. After review, you can the click on the menu button and click Approve.  
 
 
 ## ReturnClaim  
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve1.png "Click Menu")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve2.png "Click Claimant")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Return1.png "Claim List View")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Return2.png "Claim List View")
-![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/After.png "Claim List View")  
-From an approver view, click the menu button and click Claimant. You will be taken to the Claim List View, now acting in a Claimant's role.  
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve1.png "Click Claim")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve2.png "Click Menu")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Return1.png "Click Return")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Return2.png "Comment then click OK")
+![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/After.png "Claim has been returned to Claimant")  
+As an approver, click on a claim and be take to the Approver Expense List View. After review, you can the click on the menu button and click Return. A dialog will appear to leave a comment for the Claimant, and clicking OK will return the claim to the claimant.  
