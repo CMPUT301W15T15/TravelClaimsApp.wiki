@@ -128,11 +128,11 @@ From the Edit Claim View, click the menu button and click Submit to submit a thi
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Submit1.png "Click Menu")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ToApprover.png "Click Approver")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ApproverClaimList.png "Approver Claim List View")  
-From the Edit Claim View, click the menu button and click Submit to submit a this claim for approval. After you will be taken to the Claim List View.  
+From a claimant view, click the menu button and click Approver. You will be taken to the Approver Claim List View, now acting in an Approver's role.  
 
 
 ## SwitchToClaimant  
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ToClaimant1.png "Click Menu")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/ToClaimant2.png "Click Claimant")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/BackClaim3.png "Claim List View")  
-From the Edit Claim View, click the menu button and click Submit to submit a this claim for approval. After you will be taken to the Claim List View.  
+From an approver view, click the menu button and click Claimant. You will be taken to the Claim List View, now acting in a Claimant's role.  
