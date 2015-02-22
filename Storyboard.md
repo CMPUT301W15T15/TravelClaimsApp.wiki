@@ -138,7 +138,7 @@ From a claimant view, click the menu button and click Approver. You will be take
 From an approver view, click the menu button and click Claimant. You will be taken to the Claim List View, now acting in a Claimant's role.  
 
 
-## Approve  
+## ApproveClaim  
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve1.png "Click Menu")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve2.png "Click Claimant")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve3.png "Claim List View")
@@ -146,7 +146,7 @@ From an approver view, click the menu button and click Claimant. You will be tak
 From an approver view, click the menu button and click Claimant. You will be taken to the Claim List View, now acting in a Claimant's role.  
 
 
-## Return  
+## ReturnClaim  
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve1.png "Click Menu")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Approve2.png "Click Claimant")
 ![alt text](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/StoryboardImages/Return1.png "Claim List View")
