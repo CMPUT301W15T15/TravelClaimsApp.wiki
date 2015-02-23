@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/UML_SSD_1.0.png?raw=true)
