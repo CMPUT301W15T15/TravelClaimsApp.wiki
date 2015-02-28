@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/UML_SSD_1.0.png?raw=true)
+[![](https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/UML_SSD_1.0.png?raw=true)](https://raw.githubusercontent.com/CMPUT301W15T15/TravelClaimsApp/master/TravelClaimsApp/doc/UML_SSD_1.0.png)
