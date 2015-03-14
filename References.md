@@ -15,3 +15,6 @@ http://stackoverflow.com/questions/5049852/android-drawing-separator-divider-lin
 
 **Internet Connection Check** Used in manifest.xml and InternetController class, retrieved on March 13 2015 
 http://stackoverflow.com/questions/9570237/android-check-internet-connection
+
+**ArrayAdaptor Filter** Used on ClaimListAdaptor.java, retrieved on March 14 2015
+http://www.mokasocial.com/2010/07/arrayadapte-filtering-and-you/ 
