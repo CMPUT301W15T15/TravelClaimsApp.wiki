@@ -10,5 +10,8 @@ https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 **XML Border** Used in drawable/border.xml , retrieved on March 13 2015 
 http://stackoverflow.com/questions/10457135/how-to-add-border-around-linear-layout-except-at-the-bottom
 
+**XML Line** Used in claim_list_adaptor.xml, retieved on March 14 2015
+http://stackoverflow.com/questions/5049852/android-drawing-separator-divider-line-in-layout
+
 **Internet Connection Check** Used in manifest.xml and InternetController class, retrieved on March 13 2015 
 http://stackoverflow.com/questions/9570237/android-check-internet-connection
