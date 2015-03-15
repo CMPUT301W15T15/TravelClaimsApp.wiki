@@ -3,7 +3,7 @@
 
 [logo]: https://github.com/CMPUT301W15T15/TravelClaimsApp/blob/master/TravelClaimsApp/doc/ReleaseSchedule4.png "Release Schedule"
 
-Blue: Completed
-Green: Compeletion Goal 
-Yellow: In Progress
-Red: Rough
+Blue: Completed  
+Green: Compeletion Goal   
+Yellow: In Progress  
+Red: Rough  
