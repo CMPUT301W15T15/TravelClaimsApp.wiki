@@ -16,3 +16,4 @@ http://stackoverflow.com/questions/5049852/android-drawing-separator-divider-lin
 **Internet Connection Check** Used in manifest.xml and InternetController class, retrieved on March 13 2015 
 http://stackoverflow.com/questions/9570237/android-check-internet-connection
 
+**General Android reference** Used Professor Abram Hindle's Saga of the Student Picker for reference on making Android application with data persistence https://www.youtube.com/playlist?list=PL240uJOh_Vb4PtMZ0f7N8ACYkCLv0673O
