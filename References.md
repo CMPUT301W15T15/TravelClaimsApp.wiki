@@ -16,4 +16,8 @@ http://stackoverflow.com/questions/5049852/android-drawing-separator-divider-lin
 **Internet Connection Check** Used in manifest.xml and InternetController class, retrieved on *March 13 2015* 
 http://stackoverflow.com/questions/9570237/android-check-internet-connection
 
-**General Android reference** Used Professor Abram Hindle's Saga of the Student Picker for reference on making Android application with data persistence https://www.youtube.com/playlist?list=PL240uJOh_Vb4PtMZ0f7N8ACYkCLv0673O
+**General Android reference** Used Professor Abram Hindle's Saga of the Student Picker for reference on making Android application with data persistence *March 14 2015*  
+https://www.youtube.com/playlist?list=PL240uJOh_Vb4PtMZ0f7N8ACYkCLv0673O
+
+**Elastic Search Implementation** Used in File Manager and Login related activities, retrieved on *March 15 2015* 
+https://github.com/joshua2ua/AndroidElasticSearch/tree/master/src/ca/ualberta/ssrg/movies/es
