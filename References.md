@@ -7,17 +7,17 @@ http://developer.android.com/tools/testing/activity_test.html
 **Wiki Tutorial** Formatting Github Wiki *Feb 12, 2015*  
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
-**XML Border** Used in drawable/border.xml , retrieved on *March 13 2015* 
+**XML Border** Used in drawable/border.xml , retrieved on *March 13, 2015* 
 http://stackoverflow.com/questions/10457135/how-to-add-border-around-linear-layout-except-at-the-bottom
 
-**XML Line** Used in claim_list_adaptor.xml, retieved on *March 14 2015*
+**XML Line** Used in claim_list_adaptor.xml, retieved on *March 14, 2015*
 http://stackoverflow.com/questions/5049852/android-drawing-separator-divider-line-in-layout
 
-**Internet Connection Check** Used in manifest.xml and InternetController class, retrieved on *March 13 2015*  
+**Internet Connection Check** Used in manifest.xml and InternetController class, retrieved on *March 13, 2015*  
 http://stackoverflow.com/questions/9570237/android-check-internet-connection
 
-**General Android reference** Used Professor Abram Hindle's Saga of the Student Picker for reference on making Android application with data persistence *March 14 2015*  
+**General Android reference** Used Professor Abram Hindle's Saga of the Student Picker for reference on making Android application with data persistence *March 14, 2015*  
 https://www.youtube.com/playlist?list=PL240uJOh_Vb4PtMZ0f7N8ACYkCLv0673O
 
-**Elastic Search Implementation** Used in File Manager and Login related activities, retrieved on *March 15 2015*  
+**Elastic Search Implementation** Used in File Manager and Login related activities, retrieved on *March 15, 2015*  
 https://github.com/joshua2ua/AndroidElasticSearch/tree/master/src/ca/ualberta/ssrg/movies/es
