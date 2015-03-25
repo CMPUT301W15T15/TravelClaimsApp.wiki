@@ -17,13 +17,11 @@
 16. [ApproverViewClaim](#approverviewclaim)
 17. [ApproverViewReceipt](#approverviewreceipt)
 18. [ApproverCommentsClaim](#approvercommentsclaim)
-19. [UserAddClaimDestination](#useraddclaimdestination)
-20. [UserDeleteDestination](#userdeletedestination)
-21. [UserEditDestination](#usereditdestination)
-22. [UserAddDestinationGeoLocation](#useradddestinationgeolocation)
-23. [UserAddExpenseGeoLocation](#useraddexpensegeolocation)
-24. [UserSetHomeGeolocation](#usersethomegeolocation)
-25. [UserViewsGeolocation(s)](#userviewsgeolocation(s))
+19. [UserAddDestination](#useradddestination)
+20. [UserAddDestinationGeoLocation](#useradddestinationgeolocation)
+21. [UserAddExpenseGeoLocation](#useraddexpensegeolocation)
+22. [UserSetHomeGeolocation](#usersethomegeolocation)
+23. [UserViewsGeolocation(s)](#userviewsgeolocation(s))
 
 
 ## UserAddClaim
@@ -159,8 +157,8 @@ Exception | |
 |Actor | User|
 Goal | To remove tag | 
 Trigger | User select remove tag | 
-precondition | select a claim with tag on it  | 
-postcondition | the claim no longer has tag |
+Precondition | select a claim with tag on it  | 
+Postcondition | the claim no longer has tag |
 Basic Flow 1| Long click the claim you want to remove the tag|
 2| Pop up menu and select option named remove tag|
 3| Click "Remove tag" |
@@ -177,8 +175,8 @@ Exception 1|claim does not have a tag.
 |Actor | User|
 Goal | To rename a tag on a claim| 
 Trigger | User select rename tage | 
-precondition | seclect a claim with tag on it  | 
-postcondition | the claim  with a tag |
+Precondition | seclect a claim with tag on it  | 
+Postcondition | the claim  with a tag |
 Basic Flow 1| Long click the claim you want to rename the tag|
 2| Pop up menu|
 3| Click "Remove tag" from the menu|
@@ -195,8 +193,8 @@ Exception 1|claim does not have a tag.|
 |Actor | User|UserDeletePhoto
 Goal | To show the claims with a specific tag that user selected| 
 Trigger | User select one or more tags | 
-precondition | at lest one claim with tag on it  | 
-postcondition | display a listview for claims with that tag |
+Precondition | at lest one claim with tag on it  | 
+Postcondition | display a listview for claims with that tag |
 Basic Flow 1| Click filter button|
 2| Unfold the menu with list of options|
 3| Click the one or more name of tag that user want to see |
@@ -215,8 +213,8 @@ Exception 2| There are no any tags added into the menu.
 |Actor | User|
 Goal | To flag important expense| 
 Trigger | User select flag the expense| 
-precondition | the expense item has not flaged  | 
-postcondition |the expense item has flaged and display this expense in flag listView |
+Precondition | the expense item has not flaged  | 
+Postcondition |the expense item has flaged and display this expense in flag listView |
 Basic Flow 1| Long click the expense item user want to flag|
 2| Pop up menu with list of options|
 3| Click "flag" |
@@ -233,8 +231,8 @@ Exception 3| This expense item has already been flaged.
 |Actor | User|
 Goal | to take photo and add on the expense detail| 
 Trigger | click button and take photo| 
-precondition | the expense does not contain photo | 
-postcondition |the expense contain phtot and user is abble to check the photo |
+Precondition | the expense does not contain photo | 
+Postcondition |the expense contain phtot and user is abble to check the photo |
 Basic Flow 1| Click on "photo" button|
 2| system launch the camera|
 3| taking a photo of the receipt|
@@ -254,8 +252,8 @@ Exception 1| the photo is already exits.
 |Actor | User|
 Goal | to check the receipt| 
 Trigger | click on the picture| 
-precondition | the expense has a photo attach on the expense already| 
-postcondition |open the picture in a large view|
+Precondition | the expense has a photo attach on the expense already| 
+Postcondition |open the picture in a large view|
 Basic Flow 1| Click on an expense and showing the detial of the expense|
 2| click on the picture icon|
 3| system enlarge the photo of the receipt|
@@ -271,8 +269,8 @@ Exception 1| there is no photo attach on the expense.
 |Actor | User|
 Goal | to remove the photo from the expense| 
 Trigger | select the photo| 
-precondition |the expense has to have a photo attached on| 
-postcondition |the expense does not have photo |
+Precondition |the expense has to have a photo attached on| 
+Postcondition |the expense does not have photo |
 Basic Flow 1| Long click on the picture
 2| pop up a option menu|
 3| select remove|
@@ -289,8 +287,8 @@ Exception 1| the photo is already exits.
 |Actor | User|
 |Goal | Submit a claim| 
 |Trigger | User selects submit claim| 
-precondition | Claim exists and user wants to submit| 
-postcondition | Claim sent to approver. This claim cannot be modified after being submitted |
+Precondition | Claim exists and user wants to submit| 
+Postcondition | Claim sent to approver. This claim cannot be modified after being submitted |
 Basic Flow 1| Choose claim by clicking |
 2| View claim details|
 3| Press submit button |
@@ -308,8 +306,8 @@ Exception 3.1| If choose submit, and some information is invalid or incomplete.|
 |Actor | Approver |
 |Goal | approve submitted claims | 
 |Trigger | press one claim which need to be approved | 
-|precondition | information all valid, and submit date is in the rule | 
-|postcondition | show all information about the claim and expense details|
+|Precondition | information all valid, and submit date is in the rule | 
+|Postcondition | show all information about the claim and expense details|
 |Basic Flow 1| press waiting list|
 2| show all submitted claim for approval purpose with details(name, date, destination,claim status,total currency,approver name) sorted by start date of the travel |
 3| choose one claim |
@@ -326,8 +324,8 @@ Exception||
 |Actor | Approver |
 |Goal | see each expense item details and Receipt | 
 |Trigger | press one expense item | 
-precondition | this expense is valid | 
-postcondition | view receipt |
+Precondition | this expense is valid | 
+Postcondition | view receipt |
 Basic Flow 1| press one expense item |
 2| show all detail of this expense item in new view with Receipt |
 3| press return, go back to expense item list |
@@ -342,8 +340,8 @@ Exception 2| if no receipt, show no receipt mark |
 |Actor | Approver |
 |Goal | add comments before approve or reject | 
 |Trigger | enter one claim ready to approve or return | 
-precondition | all information is valid | 
-postcondition | return or approve claim with comments written by approver |
+Precondition | all information is valid | 
+Postcondition | return or approve claim with comments written by approver |
 Basic Flow 1| press one claim|
 2| add comments at bottom text field|
 3| click return or approve |
@@ -353,4 +351,90 @@ Exception 3.1| if choose return, comment cannot be null |
 3.3| if claim status was returned or approved, cannot approve or return |
 |Test Cases|ApproveCheckTest #1, ApproveCheckTest #2|
 |User Stories|US08.06.01, US08.07.01, US08.08.01|
+
+## UserAddDestination
+|Use Case 19||
+|----:|-----|
+|Name | UserAddDestination |
+|Actor | User |
+|Goal | Add a destination to a claim | 
+|Trigger | Press add destination button in edit claim screen | 
+Precondition | User has a destination to add | 
+Postcondition | Destination was added to claima and displayed in destination list |
+Basic Flow 1| Press add destination button|
+2| Enter destination name|
+3| Enter reason for destination |
+4| Return to edit claim screen|
+|Test Cases|NEED TO ADD|
+|User Stories|US01.02.01|
+
+## UserAddDestinationGeoLocation
+|Use Case 20||
+|----:|-----|
+|Name | UserAddDestinationGeoLocation |
+|Actor | User |
+|Goal | Add a geolocation to a destination | 
+|Trigger | Choose add geolocation | 
+Precondition | User has GPS or knows where the geolocation is on a map | 
+Postcondition | Geolocation is added to destination |
+Basic Flow 1| Press add geolocation|
+2| Choose GPS or Map|
+3| If GPS then return to claim screen|
+4| Else Map , go to map screen|
+Exception 2.1| No GPS or internet unavailable|
+2.2| Notify user with message|
+|Test Cases|NEED TO ADD|
+|User Stories|US10.02.01,US01.07.01|
+
+## UserAddExpenseGeoLocation
+|Use Case 21||
+|----:|-----|
+|Name | UserAddExpenseGeoLocation |
+|Actor | User |
+|Goal | Add a geolocation to a expense | 
+|Trigger | Choose add geolocation | 
+Precondition | User has GPS or knows where the geolocation is on a map | 
+Postcondition | Geolocation is added to expense |
+Basic Flow 1| Press add geolocation|
+2| Choose GPS or Map|
+3| If GPS then return to claim screen|
+4| Else Map , go to map screen|
+Exception 2.1| No GPS or internet unavailable|
+2.2| Notify user with message|
+|Test Cases|NEED TO ADD|
+|User Stories|US10.02.01,US04.09.01|
+
+## UserSetHomeGeoLocation
+|Use Case 21||
+|----:|-----|
+|Name | UserSetHomeGeoLocation |
+|Actor | User |
+|Goal | Set the home geolocation for the app | 
+|Trigger | Choose set home geolocation | 
+Precondition | User has a home geolocation they want to set | 
+Postcondition | User's home geolocation is saved|
+Basic Flow 1| Press set home geolocation|
+2| Choose GPS or Map|
+3| If GPS then return to claim screen|
+4| Else Map , go to map screen|
+Exception 2.1| No GPS or internet unavailable|
+2.2| Notify user with message|
+|Test Cases|NEED TO ADD|
+|User Stories|US10.02.01,US10.01.01|
+
+## UserViewsGeoLocation(s)
+|Use Case 22||
+|----:|-----|
+|Name | UserViewsGeoLocation(s) |
+|Actor | User |
+|Goal | View a geolocation on map| 
+|Trigger | Press geolocation icon | 
+Precondition | User has internet connection and geolocations to view | 
+Postcondition | System displays geolocations on map|
+Basic Flow 1| Press geolocation|
+2| System displays geolocations on map|
+Exception 2.1| Internet unavailable|
+2.2| Notify user with message|
+|Test Cases|NEED TO ADD|
+|User Stories|US10.03.01|
 
