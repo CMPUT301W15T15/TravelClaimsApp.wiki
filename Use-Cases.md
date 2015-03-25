@@ -17,10 +17,14 @@
 16. [ApproverViewClaim](#approverviewclaim)
 17. [ApproverViewReceipt](#approverviewreceipt)
 18. [ApproverCommentsClaim](#approvercommentsclaim)
-19. [UserAddDestinationGeoLocation](#useradddestinationgeolocation)
-20. [UserAddExpenseGeoLocation](#useraddexpensegeolocation)
-21. [UserSetHomeGeolocation](#usersethomegeolocation)
-22. [UserViewsGeolocation(s)](#userviewsgeolocation(s))
+19. [UserAddClaimDestination](#useraddclaimdestination)
+20. [UserDeleteDestination](#userdeletedestination)
+21. [UserEditDestination](#usereditdestination)
+22. [UserAddDestinationGeoLocation](#useradddestinationgeolocation)
+23. [UserAddExpenseGeoLocation](#useraddexpensegeolocation)
+24. [UserSetHomeGeolocation](#usersethomegeolocation)
+25. [UserViewsGeolocation(s)](#userviewsgeolocation(s))
+
 
 ## UserAddClaim
 |Use Case 1||
