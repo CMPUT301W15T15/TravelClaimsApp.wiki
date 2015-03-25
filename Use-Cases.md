@@ -14,9 +14,13 @@
 13. [UserViewReceipt](#userviewreceipt)
 14. [UserDeletePhoto](#userdeletephoto)
 15. [UserSubmitClaim](#usersubmitclaim)
-16. [ApproverViewClaim](#approverviewclaim)
-17. [ApproverViewReceipt](#approverviewreceipt)
-18. [ApproverCommentsClaim](#approvercommentsclaim)
+16. [UserAddDestinationGeoLocation](#useradddestinationgeolocation)
+17. [UserAddExpenseGeoLocation](#useraddexpensegeolocation)
+18. [UserSetHomeGeolocation](#usersethomegeolocation)
+19. [UserViewsGeolocation(s)](#userviewsgeolocation(s))
+20. [ApproverViewClaim](#approverviewclaim)
+21. [ApproverViewReceipt](#approverviewreceipt)
+22. [ApproverCommentsClaim](#approvercommentsclaim)
 
 ## UserAddClaim
 |Use Case 1||
