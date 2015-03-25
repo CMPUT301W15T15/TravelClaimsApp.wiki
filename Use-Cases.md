@@ -21,7 +21,7 @@
 20. [UserAddDestinationGeoLocation](#useradddestinationgeolocation)
 21. [UserAddExpenseGeoLocation](#useraddexpensegeolocation)
 22. [UserSetHomeGeolocation](#usersethomegeolocation)
-23. [UserViewsGeolocation(s)](#userviewsgeolocation(s))
+23. [UserViewsGeolocations](#userviewsgeolocations)
 
 
 ## UserAddClaim
@@ -422,7 +422,7 @@ Exception 2.1| No GPS or internet unavailable|
 |Test Cases|NEED TO ADD|
 |User Stories|US10.02.01,US10.01.01|
 
-## UserViewsGeoLocation(s)
+## UserViewsGeoLocations
 |Use Case 23||
 |----:|-----|
 |Name | UserViewsGeoLocation(s) |
