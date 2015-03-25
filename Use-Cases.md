@@ -405,7 +405,7 @@ Exception 2.1| No GPS or internet unavailable|
 |User Stories|US10.02.01,US04.09.01|
 
 ## UserSetHomeGeoLocation
-|Use Case 21||
+|Use Case 22||
 |----:|-----|
 |Name | UserSetHomeGeoLocation |
 |Actor | User |
@@ -423,7 +423,7 @@ Exception 2.1| No GPS or internet unavailable|
 |User Stories|US10.02.01,US10.01.01|
 
 ## UserViewsGeoLocation(s)
-|Use Case 22||
+|Use Case 23||
 |----:|-----|
 |Name | UserViewsGeoLocation(s) |
 |Actor | User |
