@@ -24,3 +24,6 @@ https://www.youtube.com/playlist?list=PL240uJOh_Vb4PtMZ0f7N8ACYkCLv0673O
 
 **Elastic Search Implementation:** Used in File Manager and Login related activities, retrieved on *March 15, 2015*  
 https://github.com/joshua2ua/AndroidElasticSearch/tree/master/src/ca/ualberta/ssrg/movies/es
+
+**Tutorial: How to design Android UI/GUIs in Eclipse #1:** Used to improve the UI of our app, retrieved on *March 28, 2015*
+http://www.youtube.com/watch?v=XKBJKS84UYI , http://www.youtube.com/watch?v=m4QPeorwHrc
