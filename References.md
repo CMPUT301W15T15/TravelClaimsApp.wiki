@@ -27,3 +27,6 @@ https://github.com/joshua2ua/AndroidElasticSearch/tree/master/src/ca/ualberta/ss
 
 **Tutorial: How to design Android UI/GUIs in Eclipse:** Used to improve the UI of our app, retrieved on *March 28, 2015*
 http://www.youtube.com/watch?v=XKBJKS84UYI , http://www.youtube.com/watch?v=m4QPeorwHrc
+
+**Background Image: ** Used as a background for the activities, retrieved on *March 28, 2015*
+http://support.propartyplanner.com/Pro_Party_Planner/Pro_Party_Planner_Tutorials_files/AppBackground-iPad-Master.jpg
