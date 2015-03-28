@@ -7,6 +7,9 @@ http://developer.android.com/tools/testing/activity_test.html
 **Wiki Tutorial:** Formatting Github Wiki *Feb 12, 2015*  
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
+**DatePicker Tutorial:** Used for Datepicker in edit claim and expense activites, retrieved on *February 28,2015*
+http://developer.android.com/guide/topics/ui/controls/pickers.html 
+
 **XML Border:** Used in drawable/border.xml , retrieved on *March 13, 2015* 
 http://stackoverflow.com/questions/10457135/how-to-add-border-around-linear-layout-except-at-the-bottom
 
