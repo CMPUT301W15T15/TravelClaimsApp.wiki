@@ -31,5 +31,8 @@ http://www.youtube.com/watch?v=XKBJKS84UYI , http://www.youtube.com/watch?v=m4QP
 **Background Image:** Used as a background for the activities, retrieved on *March 28, 2015*
 http://support.propartyplanner.com/Pro_Party_Planner/Pro_Party_Planner_Tutorials_files/AppBackground-iPad-Master.jpg
 
-**Button Creator:** Used to create different buttons. Retrieved on *march 28, 2015*
+**Button Creator:** Used to create different buttons. Retrieved on *March 28, 2015*
 http://angrytools.com/android/button/
+
+**Tab Tutorial:** Used to implement tabs. Retrieved *March 31, 2015*
+http://www.mkyong.com/android/android-tablayout-example/
