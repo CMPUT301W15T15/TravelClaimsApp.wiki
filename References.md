@@ -48,4 +48,4 @@ https://github.com/osmdroid/osmdroid/blob/master/OpenStreetMapViewer/src/org/osm
 
 **Map icons** Used osmdroid and osmdroidbonuspack sample projects. Retrieved on March 25,2015
 https://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMNavigator%2Fres
-https://github.com/osmdroid/osmdroid/tree/master/OpenStreetMapViewer
+ and https://github.com/osmdroid/osmdroid/tree/master/OpenStreetMapViewer
