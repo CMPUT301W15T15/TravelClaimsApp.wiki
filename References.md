@@ -36,3 +36,13 @@ http://angrytools.com/android/button/
 
 **Tab Tutorial:** Used to implement tabs. Retrieved *March 31, 2015*
 http://www.mkyong.com/android/android-tablayout-example/
+
+**osmdroid OpenStreetMap Api** Used osmdroid. Retrieved March 25, 2015
+ https://github.com/osmdroid/osmdroid. 
+
+**osmdroidbonuspack** Used for adding markers with popup bubble. Retrieved on April 1st 2015
+https://code.google.com/p/osmbonuspack/source/browse/#svn%2FBonusPackDownloads
+
+**Map Activity template** Used for MapActivity.java. Retrieved on March 25, 2015
+https://github.com/osmdroid/osmdroid/blob/master/OpenStreetMapViewer/src/org/osmdroid/samples/SampleExtensive.java
+
