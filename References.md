@@ -46,3 +46,6 @@ https://code.google.com/p/osmbonuspack/source/browse/#svn%2FBonusPackDownloads
 **Map Activity template** Used for MapActivity.java. Retrieved on March 25, 2015
 https://github.com/osmdroid/osmdroid/blob/master/OpenStreetMapViewer/src/org/osmdroid/samples/SampleExtensive.java
 
+**Map icons** Used osmdroid and osmdroidbonuspack sample projects. Retrieved on March 25,2015
+https://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMNavigator%2Fres
+https://github.com/osmdroid/osmdroid/tree/master/OpenStreetMapViewer
