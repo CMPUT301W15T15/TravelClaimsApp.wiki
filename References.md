@@ -35,7 +35,7 @@ http://support.propartyplanner.com/Pro_Party_Planner/Pro_Party_Planner_Tutorials
 http://angrytools.com/android/button/
 
 **Tab Tutorial:** Used to implement tabs. Retrieved *March 31, 2015*
-http://www.mkyong.com/android/android-tablayout-example/
+http://www.mkyong.com/android/android-tablayout-example/, http://www.androidhive.info/2012/05/android-combining-tab-layout-and-list-view/
 
 **osmdroid OpenStreetMap Api** Used osmdroid. Retrieved March 25, 2015
  https://github.com/osmdroid/osmdroid. 
