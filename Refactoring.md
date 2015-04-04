@@ -8,4 +8,9 @@ In the ClaimListController there were many instances where a new anonymous liste
 **FileManager:**  
 April 4th 2015 
 
-In the ClaimListController there were many instances where a new anonymous listener was created for  listening to updates to the model classes and then saving the claimlist to file/server. Because all the listeners have the same functionality adding a ClaimListSaveListener class to the project reduced the amount of redundant code in ClaimListController and gets used in the GeoLocationController also.
+File Manager was looked at and it was decided that spliting it into 3 sepeate FileManages for User, ClaimList, and Submitted ClaimList only lead to more code and code that required more knowledge elsewhere to handle. So parseResponse was made into it's own class and took three methods out of FileManger.
+
+**SearchHit:**  
+April 4th 2015 
+
+All non-essential code was delee for this class, including it's neighboring class 'hits' and 'searchResponse'. Only the generalization of source was need.
