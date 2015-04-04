@@ -18,3 +18,8 @@ File Manager was looked at and it was decided that spliting it into 3 sepeate Fi
 April 4th 2015 
 
 All non-essential code was delee for this class, including it's neighboring class 'hits' and 'searchResponse'. Only the generalization of source was need.
+
+**User: Password Hashing**  
+April 4th 2015 
+
+A public method was added to User that takes a string and hashes it into a SHA-256 bit byte array. It was placed in User since all hashing done in the app is associated with comparing passwords in User. This removed repititious code in the app and in test cases.
