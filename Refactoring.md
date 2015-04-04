@@ -1,4 +1,4 @@
-# Document refactoring
+### Refactoring Documentation
 
 **ClaimListController:**
 
