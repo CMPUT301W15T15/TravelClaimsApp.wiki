@@ -365,7 +365,7 @@ Basic Flow 1| Press add destination button|
 2| Enter destination name|
 3| Enter reason for destination |
 4| Return to edit claim screen|
-|Test Cases|NEED TO ADD|
+|Test Cases|DestinationTest#1 and 2|
 |User Stories|US01.02.01|
 
 ## UserAddDestinationGeoLocation
@@ -383,7 +383,7 @@ Basic Flow 1| Press add geolocation|
 4| Else Map , go to map screen|
 Exception 2.1| No GPS or internet unavailable|
 2.2| Notify user with message|
-|Test Cases|NEED TO ADD|
+|Test Cases|GeoLocationControllerTest#4|
 |User Stories|US10.02.01,US01.07.01|
 
 ## UserAddExpenseGeoLocation
@@ -401,7 +401,7 @@ Basic Flow 1| Press add geolocation|
 4| Else Map , go to map screen|
 Exception 2.1| No GPS or internet unavailable|
 2.2| Notify user with message|
-|Test Cases|NEED TO ADD|
+|Test Cases|GeoLocationControllerTest#4|
 |User Stories|US10.02.01,US04.09.01|
 
 ## UserSetHomeGeoLocation
@@ -419,7 +419,7 @@ Basic Flow 1| Press set home geolocation|
 4| Else Map , go to map screen|
 Exception 2.1| No GPS or internet unavailable|
 2.2| Notify user with message|
-|Test Cases|NEED TO ADD|
+|Test Cases|GeoLocationControllerTest#2|
 |User Stories|US10.02.01,US10.01.01|
 
 ## UserViewsGeoLocations
@@ -435,6 +435,6 @@ Basic Flow 1| Press geolocation|
 2| System displays geolocations on map|
 Exception 2.1| Internet unavailable|
 2.2| Notify user with message|
-|Test Cases|NEED TO ADD|
+|Test Cases|EditClaimActivityUITest#3,CreateUserActivityTest#8|
 |User Stories|US10.03.01|
 
