@@ -23,3 +23,8 @@ All non-essential code was delee for this class, including it's neighboring clas
 April 4th 2015 
 
 A public method was added to User that takes a string and hashes it into a SHA-256 bit byte array. It was placed in User since all hashing done in the app is associated with comparing passwords in User. This removed repititious code in the app and in test cases.
+
+**ClaimListAdaptor**
+April 4th 2015
+
+Moved the function getAmountTotals() form ClaimListAdaptor to ExpenseListController. Reduced the amount of code in the adaptor and allows us to resuse the getAmountTotals() function in the ApproverClaimListAdaptor
