@@ -32,4 +32,4 @@ Moved the function getAmountTotals() form ClaimListAdaptor to ExpenseListControl
 
 **General**
 
-We ran eclipse's JDeoderant plugin on our code, however decided that none of the suggested refactoring was helpful. 
+We ran eclipse's JDeoderant BadSmells plugin on our code, however decided that none of the suggested refactoring was helpful. 
