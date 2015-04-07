@@ -17,7 +17,7 @@ File Manager was looked at and it was decided that spliting it into 3 sepeate Fi
 **SearchHit:**  
 April 4th 2015 
 
-All non-essential code was delee for this class, including it's neighboring class 'hits' and 'searchResponse'. Only the generalization of source was need.
+All non-essential code was deleted for this class, including it's neighboring class 'hits' and 'searchResponse'. Only the generalization of source was need.
 
 **User: Password Hashing**  
 April 4th 2015 
@@ -29,3 +29,7 @@ A public method was added to User that takes a string and hashes it into a SHA-2
 April 4th 2015
 
 Moved the function getAmountTotals() form ClaimListAdaptor to ExpenseListController. Reduced the amount of code in the adaptor and allows us to resuse the getAmountTotals() function in the ApproverClaimListAdaptor
+
+**General**
+
+We ran eclipse's JDeoderant plugin on our code, however decided that none of the suggested refactoring was helpful. 
