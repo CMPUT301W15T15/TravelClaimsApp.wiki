@@ -50,4 +50,5 @@ https://github.com/osmdroid/osmdroid/blob/master/OpenStreetMapViewer/src/org/osm
 https://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMNavigator%2Fres
  and https://github.com/osmdroid/osmdroid/tree/master/OpenStreetMapViewer  
 
-**Music In Commercial** Fair Use for Educational purposes. Rock and Roll All Nite by KISS, Power Rangers Theme Song. Retrieved on April 7,2015
+**Music In Commercial** Fair Use for Educational purposes. Rock and Roll All Nite by KISS, Power Rangers Theme Song. Retrieved on April 7,2015  
+http://en.wikipedia.org/wiki/Fair_use
