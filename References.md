@@ -37,21 +37,21 @@ http://angrytools.com/android/button/
 **Tab Tutorial:** Used to implement tabs. Retrieved *March 31, 2015*
 http://www.mkyong.com/android/android-tablayout-example/, http://www.androidhive.info/2012/05/android-combining-tab-layout-and-list-view/
 
-**osmdroid OpenStreetMap Api** Used osmdroid. Retrieved March 25, 2015
+**osmdroid OpenStreetMap Api:** Used osmdroid. Retrieved March 25, 2015
  https://github.com/osmdroid/osmdroid. 
 
-**osmdroidbonuspack** Used for adding markers with popup bubble. Retrieved on April 1st 2015
+**osmdroidbonuspack:** Used for adding markers with popup bubble. Retrieved on April 1st 2015
 https://code.google.com/p/osmbonuspack/source/browse/#svn%2FBonusPackDownloads
 
-**Map Activity template** Used for MapActivity.java. Retrieved on March 25, 2015
+**Map Activity Template:** Used for MapActivity.java. Retrieved on March 25, 2015
 https://github.com/osmdroid/osmdroid/blob/master/OpenStreetMapViewer/src/org/osmdroid/samples/SampleExtensive.java  
 
-**Map icons** Used osmdroid and osmdroidbonuspack sample projects. Retrieved on March 25,2015
+**Map Icons:** Used osmdroid and osmdroidbonuspack sample projects. Retrieved on March 25,2015
 https://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMNavigator%2Fres
  and https://github.com/osmdroid/osmdroid/tree/master/OpenStreetMapViewer  
 
-**Music In Commercial** Fair Use for Educational purposes. Rock and Roll All Nite by KISS, Power Rangers Theme Song. Retrieved on April 7,2015  
+**Music In Commercial:** Fair Use for Educational purposes. Rock and Roll All Nite by KISS, Power Rangers Theme Song. Retrieved on April 7,2015  
 http://en.wikipedia.org/wiki/Fair_use  
 
-**Explosion In Commercial** Usage GPL 2.0. Retrieved on April 7,2015  
+**Explosion In Commercial:** Usage GPL 2.0. Retrieved on April 7,2015  
 https://archive.org/details/OpenSourceBigExplosion
